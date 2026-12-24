@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/adaniels2028/dev_ws/src/my_bot" FILES "/home/adaniels2028/dev_ws/src/my_bot/build/my_bot/ament_cmake_core/my_botConfig.cmake" "/home/adaniels2028/dev_ws/src/my_bot/build/my_bot/ament_cmake_core/my_botConfig-version.cmake" "DESTINATION" "share/my_bot/cmake")

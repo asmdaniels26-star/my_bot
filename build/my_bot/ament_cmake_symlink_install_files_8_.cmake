@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/adaniels2028/dev_ws/src/my_bot" FILES "/home/adaniels2028/dev_ws/src/my_bot/build/my_bot/ament_cmake_environment_hooks/local_setup.sh" "DESTINATION" "share/my_bot")
